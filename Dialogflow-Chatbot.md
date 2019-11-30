@@ -8,6 +8,12 @@ Following parameters will be required as input by the user:
 * Reservation Time
 * Menu (all items the customer wants to order for the given time at given restaurant)
 
+## Entities
+
+2 new entities had to be defined
+* items - which is a list containing all items the customer ordered
+* RestaurantName 
+
 ## Intents
 
 | Intent | Contexts | Events | Training Phrases | Action and parameters | Responses |
