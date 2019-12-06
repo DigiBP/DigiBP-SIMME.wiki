@@ -5,3 +5,5 @@
 ## b. Create get online order API in integromat
 ### added webhook for get onlinepreorder from DMN Table.
 ![image](https://user-images.githubusercontent.com/55669554/70307400-5e0e7700-1809-11ea-9917-25a3301d83b6.png)
+## c. Added Googlesheet for reading a data 
+
