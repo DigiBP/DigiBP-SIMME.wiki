@@ -6,25 +6,25 @@
    Our preonline booking enables customer to book a table online and order food in advance.
    By reducing the table and meal waiting time, you can serve more clients every day.
 ## Start: Customer wants to make a reservation
-### If customer wants to make a reservation, they can use our online app.
+   If customer wants to make a reservation, they can use our online app.
 ## Task:Reservation
-### customer can enter their menu , time and restaurant name in our chatbot.
+   customer can enter their menu , time and restaurant name in our chatbot.
 ## Task: Check availability
-### Depends on their input ,our service will check the availability
+    Depends on their input ,our service will check the availability
 ## Decision: Free Table / No free table
-### check if there is free table  or not.If no table is available, the customer should leave.
+   check if there is free table  or not.If no table is available, the customer should leave.
 ## Task:Reservation
-### If a table is free,a reservation has been made in advance.
+   If a table is free,a reservation has been made in advance.
 ## Task:Notify
-###### customer get the confirmation about restaurant name.
+   customer get the confirmation about restaurant name.
 ## Task:Display
-### Menu items and time will be displayed in the kitchen. So that chef can organize it on time.
+   Menu items and time will be displayed in the kitchen. So that chef can organize it on time.
 ## Task:Serve Drink
-### Drinks will be served as soon as possible.
+   Drinks will be served as soon as possible.
 ## Task:Serve Food
-###As soon as the kitchen indicates that they are done preparing meals,they will get served.
+   As soon as the kitchen indicates that they are done preparing meals,they will get served.
 ## Task:Give Feedback
-### when the customer finished the meal, they can give feedback .
+   when the customer finished the meal, they can give feedback .
 ## Task:Get receipt
-### Customer will receive their bill by mail 
+   Customer will receive their bill by mail 
 ## End: Customer leaves
