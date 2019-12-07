@@ -2,19 +2,29 @@
 ## TO-BE model for Online Preordering system
 ### After reviewing the as is model,some changes implemented in the following to-be model.
 ![image](https://user-images.githubusercontent.com/55669554/70308756-3ec51900-180c-11ea-9e30-b18c05a2f5f5.png)
-# Description
-## Our preonline booking enables customer to book a table online and order food in advance.
+## Description
+### Our preonline booking enables customer to book a table online and order food in advance.
    By reducing the table and meal waiting time, you can serve more clients every day.
-# Start: Customer wants to make a reservation
-## 
-# Task:Reservation
-# Task: Check availability$
-# Decision: Free Table / No free table
-# Task:Reservation
-# Task:Notify
-# Task:Display
-# Task:Serve Drink
-# Task:Serve Food
-# Task:Give Feedback
-# Task:Get reciept
-# End: Customer leaves
+## Start: Customer wants to make a reservation
+### If customer wants to make a reservation, they can use our online app.
+## Task:Reservation
+### customer can enter their menu , time and restaurant name in our chatbot.
+## Task: Check availability
+### Depends on their input ,our service will check the availability
+## Decision: Free Table / No free table
+### check if there is free table  or not.If no table is available, the customer should leave.
+## Task:Reservation
+### If a table is free,a reservation has been made in advance.
+## Task:Notify
+###### customer get the confirmation about restaurant name.
+## Task:Display
+### Menu items and time will be displayed in the kitchen. So that chef can organize it on time.
+## Task:Serve Drink
+### Drinks will be served as soon as possible.
+## Task:Serve Food
+###As soon as the kitchen indicates that they are done preparing meals,they will get served.
+## Task:Give Feedback
+### when the customer finished the meal, they can give feedback .
+## Task:Get receipt
+### Customer will receive their bill by mail 
+## End: Customer leaves
