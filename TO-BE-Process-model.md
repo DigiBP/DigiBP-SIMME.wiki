@@ -8,9 +8,9 @@
 ## Start: Customer wants to make a reservation
    If customer wants to make a reservation, they can use our online app.
 ## Task:Reservation
-   customer can enter their menu , time and restaurant name in our chatbot.
+   customer can enter their menu , time and restaurant name in our chat bot.
 ## Task: Check availability
-    Depends on their input ,our service will check the availability
+   Depends on their input ,our service will check the availability
 ## Decision: Free Table / No free table
    check if there is free table  or not.If no table is available, the customer should leave.
 ## Task:Reservation
