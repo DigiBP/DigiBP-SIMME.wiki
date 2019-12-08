@@ -1,6 +1,6 @@
 # AI Service:
 ## a. DMN Table
-### Before start with AI , we need to create decision table with contents of opening hours,menu as a input and put one output column for accepting the free table or not.
+### Before start with AI , we need to create decision table with contents of opening hours,menu as a input and put one output column for accepting the free table or not for checking the restaurant availability.
 ![dmn](https://user-images.githubusercontent.com/55669554/70392870-64a51600-19e4-11ea-8875-c8b663ccd394.png)
 ![](![](![Screenshot (1)](https://user-images.githubusercontent.com/55669554/70306513-51891f00-1807-11ea-920f-4f6dad2c7fb6.png)))
 ## b. Create get online order API in integromat
