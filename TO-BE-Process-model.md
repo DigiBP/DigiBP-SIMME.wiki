@@ -23,8 +23,9 @@
 ## Task:
    ![nt](https://user-images.githubusercontent.com/55669554/70393372-573e5a80-19e9-11ea-9912-2c19ef9dfeef.png)
      customer get the confirmation about restaurant name.
-## Task:Display
-   Menu items and time will be displayed in the kitchen. So that chef can organize it on time.
+## Task:
+   ![di](https://user-images.githubusercontent.com/55669554/70393374-5a394b00-19e9-11ea-822a-71ea3f61d155.png)
+      Menu items and time will be displayed in the kitchen. So that chef can organize it on time.
 ## Task:Serve Drink
    Drinks will be served as soon as possible.
 ## Task:Serve Food
