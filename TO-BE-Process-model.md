@@ -12,10 +12,11 @@
    ![reservation](https://user-images.githubusercontent.com/55669554/70393130-63c1b380-19e7-11ea-9bcd-2be5bc120734.png)
       customer can enter their menu , time and restaurant name in our chat bot.
 ## Task: 
-   ![free](https://user-images.githubusercontent.com/55669554/70393308-c4052500-19e8-11ea-8fa8-33baf316d5b3.png)
+   
    Depends on their input ,our service will check the availability
-## Decision: Free Table / No free table
-   check if there is free table  or not.If no table is available, the customer should leave.
+## Decision: 
+   ![free](https://user-images.githubusercontent.com/55669554/70393308-c4052500-19e8-11ea-8fa8-33baf316d5b3.png)
+     check if there is free table  or not.If no table is available, the customer should leave.
 ## Task:Reservation
    If a table is free,a reservation has been made in advance.
 ## Task:Notify
