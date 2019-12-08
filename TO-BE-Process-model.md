@@ -17,8 +17,9 @@
 ## Decision: 
    ![free](https://user-images.githubusercontent.com/55669554/70393308-c4052500-19e8-11ea-8fa8-33baf316d5b3.png)
      check if there is free table  or not.If no table is available, the customer should leave.
-## Task:Reservation
-   If a table is free,a reservation has been made in advance.
+## Task:
+   ![ri](https://user-images.githubusercontent.com/55669554/70393367-5279a680-19e9-11ea-90a2-5c817dfcc3b8.png)
+     If a table is free,a reservation has been made in advance.
 ## Task:Notify
    customer get the confirmation about restaurant name.
 ## Task:Display
