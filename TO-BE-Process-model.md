@@ -26,9 +26,9 @@
 ## Task:
    ![di](https://user-images.githubusercontent.com/55669554/70393374-5a394b00-19e9-11ea-822a-71ea3f61d155.png)
       Menu items and time will be displayed in the kitchen. So that chef can organize it on time.
-## Task:Serve Drink
+## Task:
+   ![se](https://user-images.githubusercontent.com/55669554/70393377-5e656880-19e9-11ea-86de-a5828f955aa0.png)
    Drinks will be served as soon as possible.
-## Task:Serve Food
    As soon as the kitchen indicates that they are done preparing meals,they will get served.
 ## Task:Give Feedback
    when the customer finished the meal, they can give feedback .
