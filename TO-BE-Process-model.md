@@ -30,8 +30,9 @@
    ![se](https://user-images.githubusercontent.com/55669554/70393377-5e656880-19e9-11ea-86de-a5828f955aa0.png)
    Drinks will be served as soon as possible.
    As soon as the kitchen indicates that they are done preparing meals,they will get served.
-## Task:Give Feedback
-   when the customer finished the meal, they can give feedback .
+## Task:
+   ![fe](https://user-images.githubusercontent.com/55669554/70393379-62918600-19e9-11ea-97ca-1e292adacd57.png)
+      when the customer finished the meal, they can give feedback .
 ## Task:Get receipt
    Customer will receive their bill by mail 
 ## End: Customer leaves
