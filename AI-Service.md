@@ -7,4 +7,6 @@
 ![image](https://user-images.githubusercontent.com/55669554/70307400-5e0e7700-1809-11ea-9917-25a3301d83b6.png)
 ## c. Added Googlesheet for reading a data 
 ![image](https://user-images.githubusercontent.com/55669554/70307740-22c07800-180a-11ea-92bf-2be106845ed6.png)
+## Presenting Bill
+The bill will be sent as the customer finished the meal.
 
