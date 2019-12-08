@@ -36,4 +36,6 @@
 ## Task:
    ![re](https://user-images.githubusercontent.com/55669554/70393384-658c7680-19e9-11ea-8114-f9b57f58ce6a.png)
    Customer will receive their bill by mail 
-## End: Customer leaves
+## End:
+   ![end](https://user-images.githubusercontent.com/55669554/70393457-54903500-19ea-11ea-9614-672fc88ae7dc.png)
+      Customer leaves
