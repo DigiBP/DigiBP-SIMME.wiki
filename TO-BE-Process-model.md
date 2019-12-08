@@ -20,8 +20,9 @@
 ## Task:
    ![ri](https://user-images.githubusercontent.com/55669554/70393367-5279a680-19e9-11ea-90a2-5c817dfcc3b8.png)
      If a table is free,a reservation has been made in advance.
-## Task:Notify
-   customer get the confirmation about restaurant name.
+## Task:
+   ![nt](https://user-images.githubusercontent.com/55669554/70393372-573e5a80-19e9-11ea-9912-2c19ef9dfeef.png)
+     customer get the confirmation about restaurant name.
 ## Task:Display
    Menu items and time will be displayed in the kitchen. So that chef can organize it on time.
 ## Task:Serve Drink
