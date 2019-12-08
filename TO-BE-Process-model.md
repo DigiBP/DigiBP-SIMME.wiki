@@ -9,7 +9,7 @@
   
     If customer wants to make a reservation, they can use our online app.
 ## Task:
-   ###![reservation](https://user-images.githubusercontent.com/55669554/70393130-63c1b380-19e7-11ea-9bcd-2be5bc120734.png)
+   ![reservation](https://user-images.githubusercontent.com/55669554/70393130-63c1b380-19e7-11ea-9bcd-2be5bc120734.png)
       customer can enter their menu , time and restaurant name in our chat bot.
 ## Task: Check availability
    Depends on their input ,our service will check the availability
