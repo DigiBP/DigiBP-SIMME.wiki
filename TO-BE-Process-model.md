@@ -7,8 +7,7 @@
    By reducing the table and meal waiting time, you can serve more clients every day.
 ## Start:
     ![reservation](https://user-images.githubusercontent.com/55669554/70393130-63c1b380-19e7-11ea-9bcd-2be5bc120734.png)
-
-   If customer wants to make a reservation, they can use our online app.
+    If customer wants to make a reservation, they can use our online app.
 ## Task:Reservation
    customer can enter their menu , time and restaurant name in our chat bot.
 ## Task: Check availability
