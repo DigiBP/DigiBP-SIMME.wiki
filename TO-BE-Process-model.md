@@ -33,6 +33,7 @@
 ## Task:
    ![fe](https://user-images.githubusercontent.com/55669554/70393379-62918600-19e9-11ea-97ca-1e292adacd57.png)
       when the customer finished the meal, they can give feedback .
-## Task:Get receipt
+## Task:
+   ![re](https://user-images.githubusercontent.com/55669554/70393384-658c7680-19e9-11ea-8114-f9b57f58ce6a.png)
    Customer will receive their bill by mail 
 ## End: Customer leaves
