@@ -4,3 +4,6 @@
 
 Having this in mind, we created this online preorder system for restaurants. Customers can place the orders  in advance, depending on the restaurant’s policy. 
 ![](https://ordering.co/wp-content/uploads/2017/12/seo122-min.png)
+
+## Idea of this project:
+
