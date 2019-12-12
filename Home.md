@@ -7,8 +7,7 @@ Having this in mind, we created this online preorder system for restaurants. Cus
 Restaurants use waiters to get the custom orders of each client. Digitalizing the ordering process would reduce the waiters needed to fully operate a restaurant, as the ordering process would not need any human involvement, as long as the client has all the necessary tools to order the desired menu.
 
 To facilitate menu choices, a decision support system is integrated, which, according to the selected parameters, returns images and descriptions of menus fitting the chosen criteria. 
-Relevant parameters include: Kind of meat, Vegetarian, Vegan, Side dish choice (more?).
-Special needs can be satisfied by including options such as allergies and seasoning wishes, as well as meat options regarding doneness, to ensure customer safety and satisfaction.
+
 
 
 ## Idea of this project:
