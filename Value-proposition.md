@@ -7,7 +7,7 @@
 3. Besides this section for customer view the menu that restaurant prepared and make their ordering.
 4. Restaurant manage their business by manual especially take customer ordering.
 5. Need more paper to take the order
-# Benefits of online pre ordering system
+# Benefits of online preordering system
  *Reduce time-consuming phone orders and eliminate illegible fax orders.
  *No more busy phones or the requirement for extra phone lines.
  *An edge over the competition at an affordable price
