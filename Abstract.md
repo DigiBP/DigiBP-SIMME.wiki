@@ -1,4 +1,6 @@
+#Abstract
 Our  proposed  system  is  an  online  food  ordering  system  that enables    ease    for    the    customers.    It    overcomes the disadvantages   of   the   traditional   queuing   system.   Our proposed system is a medium to order online food hassle free from   restaurants   as   well   as   mess   service.   This   system improves the method of  taking  the  order  from  customer.  The online  food  ordering  system  sets  up  a  food  menu  online  and customers  can  easily  place  the  order  as  per  their  wish.  Also with a food menu, customers can easily track the orders. This system also provides a feedback system in which user can rate the  food  items.  The  payment  can  be  made  online  or  pay-on-delivery system.The  Restaurant  management systems motivates us to develop the system. 
+#Benefits
  *Reduce time-consuming phone orders and eliminate illegible fax orders.
  *No more busy phones or the requirement for extra phone lines.
  *An edge over the competition at an affordable price
