@@ -1,5 +1,8 @@
 # Restaurant preorder system
 
+## Customer journey and why this is a good idea!
+![integromat scenario with 3 branches](https://github.com/DigiBP/DigiBP-SIMME/blob/master/documents/images/customerJourney.png)
+
 ## General digitalization
 Restaurants use waiters to get the custom orders of each client. Digitalizing the ordering process would reduce the waiters needed to fully operate a restaurant, as the ordering process would not need any human involvement, as long as the client has all the necessary tools to order the desired menu.
 
@@ -21,3 +24,4 @@ Guests can leave a review for a restaurant via app, and this information can be 
 - User preorders restaurant at a given restaurant and doesn’t show up.
 The price for the given order will be booked at the confirmation of the preorder to avoid scam.<br>
 <b>Solution:</b> Payment on order confirmation
+
