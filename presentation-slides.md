@@ -31,6 +31,8 @@ Builds a customer database
 Provides a channel for marketing and lowering advertising cost.
 Greater customer satisfaction!!!
 ## Database Design
+![db](https://user-images.githubusercontent.com/55669554/70865061-4cd80f80-1f59-11ea-8694-62ec2223589a.png)
+## Live Demo
 
 
 
