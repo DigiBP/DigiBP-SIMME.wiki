@@ -1,5 +1,4 @@
-# ONLINE PRE ORDERING SYSTEM
-       FOR RESTAURANTS
+# ONLINE PRE ORDERING SYSTEM FOR RESTAURANTS
 ![image](https://user-images.githubusercontent.com/55669554/70864952-10f07a80-1f58-11ea-9239-81cd762d0a20.png)
 ## Problem with the offline restaurants
 1.Waiters will take a long time to take the orders and to deliver in the kitchen
