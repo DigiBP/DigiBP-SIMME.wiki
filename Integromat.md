@@ -19,3 +19,7 @@ As soon as the user has entered a restaurant, time and a menu and finally confir
 
 #### QR code containing the Information of the order
 ![Email confirmation containing the full order with attached QR code](https://github.com/DigiBP/DigiBP-SIMME/blob/master/documents/images/QRcode.png)
+
+### 3 - Feedback
+If a user wished to leave any feedback, he can do so by entering "Feedback <restaurantName> <1-10>"<br>
+The feedback is stored in another spreadsheet, making it able to calculate averages for restaurants etc.
